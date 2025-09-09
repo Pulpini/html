@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entramados</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">Centro Psicologico Entramados</div>
+        <div class="nav-links">
+            <a href="#personal">Nuestro personal de atención</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="main-content">
+        <h2>Servicios</h2>
+        <p>Ofrecemos distintas modalidades de terapia adaptadas a las necesidades de cada persona.</p>
+
+        <!-- CARDS DE SERVICIOS -->
+        <div class="row">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="https://img.freepik.com/vector-premium/esposa-esposo-teniendo-sesion-terapia-psicologica-psicologo-caricatura-ilustracion-vectorial-aislada_1284-66817.jpg?w=360" class="card-img-top" alt="Terapia de pareja">
+                <div class="card-body">
+                    <h5 class="card-title">Terapia de pareja</h5>
+                    <p class="card-text">Ayuda profesional para fortalecer la relación, mejorar la comunicación y resolver conflictos.</p>
+                </div>
+                <div class="card-footer"></div>
+                <button class="btn">Agendar</button>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="https://centropsicalma.com/wp-content/uploads/2023/01/primera-sesion-en-terapia.jpeg" class="card-img-top" alt="Terapia cognitivo-conductual">
+                <div class="card-body">
+                    <h5 class="card-title">Terapia cognitivo-conductual</h5>
+                    <p class="card-text">Un enfoque práctico para cambiar pensamientos y conductas negativas.</p>
+                </div>
+                <div class="card-footer"></div>
+                <button class="btn">Agendar</button>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTO6S9WqISOo79O81rTQfniDXvfLUXJTV9FIRv2OVqj2z6yKZlc4R_nApeIVsv3ol0l3fjro85jnqH405BiZVwY1nwwDAV37qfTgznt3-hj--q94jG6lHWIpGQLKT4ULBGfIeR_owSxHyzS0X6S28nNqM5ScTrP0-2KyIMt_c81eDrncnfCrhg2YmR89w/s320/terapia-cognitivo-conductual.jpeg" class="card-img-top" alt="Terapia sistémica breve">
+                <div class="card-body">
+                    <h5 class="card-title">Terapia sistémica breve</h5>
+                    <p class="card-text">Aborda los problemas desde la interacción con el entorno (familia, pareja, etc.).</p>
+                </div>
+                <div class="card-footer"></div>
+                <button class="btn">Agendar</button>
+            </div>
+        </div>
+    </section>
+    <!-- SOBRE NOSOTROS -->
+    <div class="main-content">
+        <h1>Sobre nosotros</h1>
+        <p>Nuestro servicio de psicología se enfoca en brindar apoyo a profesionales que experimentan ansiedad y estrés laboral, utilizando una plataforma digital segura y accesible para terapias en línea. Nos especializamos en ofrecer recursos de autoayuda personalizados y herramientas de seguimiento del progreso para ayudar a nuestros clientes a manejar sus desafíos emocionales de manera efectiva, en un entorno inclusivo y de apoyo</p>
+    </div>
+
+    <!-- PERSONAL -->
+    <section id="personal" class="main-content">
+        <h2>Nuestro personal de atención</h2>
+        <p>Nuestra psicologa de cabecilla Macarena Bugge Marinovic cuenta con años de atencion en el rubro y consta de multiples especialidades. esto es un ejemplo. modificar despues</p>
+        <!-- Puedes agregar una galería, fotos o cards más adelante -->
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="main-content">
+        <h2>Contacto</h2>
+        <p>¿Tienes dudas o deseas agendar una sesión? ¡Contáctanos!</p>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <form action="#" method="post" style="display: flex; flex-direction: column; gap: 15px; max-width: 600px; margin: 0 auto;">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit" style="padding: 10px 20px; background-color: #2980b9; color: white; border: none; border-radius: 5px; cursor: pointer;">Enviar</button>
+        </form>
+    </section>
+
+</body>
+</html>
